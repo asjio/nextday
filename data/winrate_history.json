@@ -1416,5 +1416,25 @@
     "actual": 2.2
    }
   ]
+ },
+ {
+  "pred_date": "2026-10-30",
+  "target_date": "2026-11-02",
+  "n": 1,
+  "hit_rate": 1.0,
+  "avg_actual": 4.01,
+  "top12_hit_rate": 1.0,
+  "top12_avg": 4.01,
+  "high_conf_n": 0,
+  "high_conf_hit_rate": null,
+  "high_conf_avg": null,
+  "top5": [
+   {
+    "code": "002378",
+    "name": "章源钨业",
+    "p_up": 0.517,
+    "actual": 4.01
+   }
+  ]
  }
 ]
